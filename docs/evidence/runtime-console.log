@@ -1,0 +1,407 @@
+[] 2026-12-27 01:58:24.899 [main] INFO  c.e.l.LoggingDemoApplication - Starting LoggingDemoApplication v1.0.0 using Java 21.0.13.1 with PID 206258 (/home/white_ember/Documents/Codex/2026-12-26/new-chat/work/ss18-ex02/target/logging-profile-demo.jar started by white_ember in /home/white_ember/Documents/Codex/2026-12-26/new-chat/work/ss18-ex02)
+[] 2026-12-27 01:58:24.909 [main] INFO  c.e.l.LoggingDemoApplication - The following 1 profile is active: "prod"
+[] 2026-12-27 01:58:25.929 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 40329 (http)
+[] 2026-12-27 01:58:25.944 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-127.0.0.1-40329"]
+[] 2026-12-27 01:58:25.946 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+[] 2026-12-27 01:58:25.947 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.55]
+[] 2026-12-27 01:58:25.978 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+[] 2026-12-27 01:58:25.978 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1024 ms
+[] 2026-12-27 01:58:26.577 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-127.0.0.1-40329"]
+[] 2026-12-27 01:58:26.595 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 40329 (http) with context path '/'
+[] 2026-12-27 01:58:26.682 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 38041 (http)
+[] 2026-12-27 01:58:26.683 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-127.0.0.1-38041"]
+[] 2026-12-27 01:58:26.683 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+[] 2026-12-27 01:58:26.683 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.55]
+[] 2026-12-27 01:58:26.685 [main] INFO  o.a.c.c.C.[Tomcat-1].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+[] 2026-12-27 01:58:26.686 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 86 ms
+[] 2026-12-27 01:58:26.705 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoints beneath base path '/actuator'
+[] 2026-12-27 01:58:26.742 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-127.0.0.1-38041"]
+[] 2026-12-27 01:58:26.745 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 38041 (http) with context path '/'
+[] 2026-12-27 01:58:26.766 [main] INFO  c.e.l.LoggingDemoApplication - Started LoggingDemoApplication in 2.687 seconds (process running for 3.102)
+[] 2026-12-27 01:58:26.849 [main] INFO  c.example.loggingdemo.LoggingProbe - EFFECTIVE root=INFO com.example=INFO verification.external=INFO
+[] 2026-12-27 01:58:26.850 [main] INFO  c.example.loggingdemo.LoggingProbe - PROFILE_PROBE INFO
+[] 2026-12-27 01:58:26.850 [main] WARN  c.example.loggingdemo.LoggingProbe - PROFILE_PROBE WARN
+[] 2026-12-27 01:58:26.850 [main] ERROR c.example.loggingdemo.LoggingProbe - PROFILE_PROBE ERROR
+[] 2026-12-27 01:58:26.850 [main] INFO  verification.external - ROOT_PROBE INFO
+[] 2026-12-27 01:58:26.851 [main] WARN  verification.external - ROOT_PROBE WARN
+[] 2026-12-27 01:58:26.851 [main] ERROR verification.external - ROOT_PROBE ERROR
+[] 2026-12-27 01:58:27.040 [http-nio-127.0.0.1-38041-exec-1] INFO  o.a.c.c.C.[Tomcat-1].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServletRegistration'
+[] 2026-12-27 01:58:27.041 [http-nio-127.0.0.1-38041-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServletRegistration'
+[] 2026-12-27 01:58:27.042 [http-nio-127.0.0.1-38041-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+[] 2026-12-27 01:58:27.214 [http-nio-127.0.0.1-40329-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[] 2026-12-27 01:58:27.215 [http-nio-127.0.0.1-40329-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+[] 2026-12-27 01:58:27.215 [http-nio-127.0.0.1-40329-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+[7b94db51-c439-4289-a88e-e6e2d5a33d01] 2026-12-27 01:58:27.380 [http-nio-127.0.0.1-40329-exec-2] INFO  c.e.l.t.TransactionController - Transaction started probeId=seq-one
+[7b94db51-c439-4289-a88e-e6e2d5a33d01] 2026-12-27 01:58:27.380 [http-nio-127.0.0.1-40329-exec-2] INFO  c.e.l.transaction.TransactionService - Order validated probeId=seq-one
+[7b94db51-c439-4289-a88e-e6e2d5a33d01] 2026-12-27 01:58:27.481 [http-nio-127.0.0.1-40329-exec-2] INFO  c.e.l.transaction.TransactionService - Payment processed probeId=seq-one
+[7b94db51-c439-4289-a88e-e6e2d5a33d01] 2026-12-27 01:58:27.481 [http-nio-127.0.0.1-40329-exec-2] INFO  c.e.l.t.TransactionController - Transaction completed probeId=seq-one
+[74cc7897-3b90-4e24-8234-b54d788aca6b] 2026-12-27 01:58:27.484 [http-nio-127.0.0.1-40329-exec-3] INFO  c.e.l.t.TransactionController - Transaction started probeId=seq-two
+[74cc7897-3b90-4e24-8234-b54d788aca6b] 2026-12-27 01:58:27.484 [http-nio-127.0.0.1-40329-exec-3] INFO  c.e.l.transaction.TransactionService - Order validated probeId=seq-two
+[74cc7897-3b90-4e24-8234-b54d788aca6b] 2026-12-27 01:58:27.585 [http-nio-127.0.0.1-40329-exec-3] INFO  c.e.l.transaction.TransactionService - Payment processed probeId=seq-two
+[74cc7897-3b90-4e24-8234-b54d788aca6b] 2026-12-27 01:58:27.585 [http-nio-127.0.0.1-40329-exec-3] INFO  c.e.l.t.TransactionController - Transaction completed probeId=seq-two
+[ac665631-8531-438c-8efa-00eecb7a3480] 2026-12-27 01:58:27.587 [http-nio-127.0.0.1-40329-exec-4] INFO  c.e.l.t.TransactionController - Transaction started probeId=failure-one
+[ac665631-8531-438c-8efa-00eecb7a3480] 2026-12-27 01:58:27.588 [http-nio-127.0.0.1-40329-exec-4] INFO  c.e.l.transaction.TransactionService - Order validated probeId=failure-one
+[ac665631-8531-438c-8efa-00eecb7a3480] 2026-12-27 01:58:27.688 [http-nio-127.0.0.1-40329-exec-4] ERROR c.e.l.t.TransactionController - Transaction Failed probeId=failure-one
+java.lang.IllegalStateException: Synthetic transaction failure
+	at com.example.loggingdemo.transaction.TransactionService.process(TransactionService.java:11)
+	at com.example.loggingdemo.transaction.TransactionController.verify(TransactionController.java:21)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.example.loggingdemo.filter.RequestIdFilter.doFilterInternal(RequestIdFilter.java:26)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1272)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1797)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[2d170dca-cfa6-49d5-baf6-44cd3d7b27db] 2026-12-27 01:58:27.694 [http-nio-127.0.0.1-40329-exec-5] INFO  c.e.l.t.TransactionController - Transaction started probeId=after-failure
+[2d170dca-cfa6-49d5-baf6-44cd3d7b27db] 2026-12-27 01:58:27.694 [http-nio-127.0.0.1-40329-exec-5] INFO  c.e.l.transaction.TransactionService - Order validated probeId=after-failure
+[2d170dca-cfa6-49d5-baf6-44cd3d7b27db] 2026-12-27 01:58:27.795 [http-nio-127.0.0.1-40329-exec-5] INFO  c.e.l.transaction.TransactionService - Payment processed probeId=after-failure
+[2d170dca-cfa6-49d5-baf6-44cd3d7b27db] 2026-12-27 01:58:27.795 [http-nio-127.0.0.1-40329-exec-5] INFO  c.e.l.t.TransactionController - Transaction completed probeId=after-failure
+[fd4f7627-5299-45eb-a2cb-60ed68a101fb] 2026-12-27 01:58:27.803 [http-nio-127.0.0.1-40329-exec-7] INFO  c.e.l.t.TransactionController - Transaction started probeId=concurrent-01
+[a442ae15-0dc8-46a1-8bd1-de5669cc36ba] 2026-12-27 01:58:27.803 [http-nio-127.0.0.1-40329-exec-6] INFO  c.e.l.t.TransactionController - Transaction started probeId=concurrent-00
+[a442ae15-0dc8-46a1-8bd1-de5669cc36ba] 2026-12-27 01:58:27.804 [http-nio-127.0.0.1-40329-exec-6] INFO  c.e.l.transaction.TransactionService - Order validated probeId=concurrent-00
+[fd4f7627-5299-45eb-a2cb-60ed68a101fb] 2026-12-27 01:58:27.804 [http-nio-127.0.0.1-40329-exec-7] INFO  c.e.l.transaction.TransactionService - Order validated probeId=concurrent-01
+[3774f7c2-3b54-4f4a-9704-4688df86df3f] 2026-12-27 01:58:27.804 [http-nio-127.0.0.1-40329-exec-1] INFO  c.e.l.t.TransactionController - Transaction started probeId=concurrent-05
+[05abf2b2-1ab0-477c-91be-f3f6277702ca] 2026-12-27 01:58:27.804 [http-nio-127.0.0.1-40329-exec-8] INFO  c.e.l.t.TransactionController - Transaction started probeId=concurrent-02
+[cef50162-3beb-453e-a8fc-614699acc073] 2026-12-27 01:58:27.804 [http-nio-127.0.0.1-40329-exec-9] INFO  c.e.l.t.TransactionController - Transaction started probeId=concurrent-04
+[59010e74-1023-4d23-bec2-6ce3276ab602] 2026-12-27 01:58:27.804 [http-nio-127.0.0.1-40329-exec-2] INFO  c.e.l.t.TransactionController - Transaction started probeId=concurrent-07
+[5715f2b8-62dc-4215-8e24-cd542e6171dd] 2026-12-27 01:58:27.804 [http-nio-127.0.0.1-40329-exec-10] INFO  c.e.l.t.TransactionController - Transaction started probeId=concurrent-03
+[3774f7c2-3b54-4f4a-9704-4688df86df3f] 2026-12-27 01:58:27.804 [http-nio-127.0.0.1-40329-exec-1] INFO  c.e.l.transaction.TransactionService - Order validated probeId=concurrent-05
+[9a3aef5c-e2dd-49f4-92d1-e2d35ea9fd92] 2026-12-27 01:58:27.804 [http-nio-127.0.0.1-40329-exec-3] INFO  c.e.l.t.TransactionController - Transaction started probeId=concurrent-06
+[05abf2b2-1ab0-477c-91be-f3f6277702ca] 2026-12-27 01:58:27.804 [http-nio-127.0.0.1-40329-exec-8] INFO  c.e.l.transaction.TransactionService - Order validated probeId=concurrent-02
+[59010e74-1023-4d23-bec2-6ce3276ab602] 2026-12-27 01:58:27.804 [http-nio-127.0.0.1-40329-exec-2] INFO  c.e.l.transaction.TransactionService - Order validated probeId=concurrent-07
+[cef50162-3beb-453e-a8fc-614699acc073] 2026-12-27 01:58:27.804 [http-nio-127.0.0.1-40329-exec-9] INFO  c.e.l.transaction.TransactionService - Order validated probeId=concurrent-04
+[9a3aef5c-e2dd-49f4-92d1-e2d35ea9fd92] 2026-12-27 01:58:27.804 [http-nio-127.0.0.1-40329-exec-3] INFO  c.e.l.transaction.TransactionService - Order validated probeId=concurrent-06
+[5715f2b8-62dc-4215-8e24-cd542e6171dd] 2026-12-27 01:58:27.805 [http-nio-127.0.0.1-40329-exec-10] INFO  c.e.l.transaction.TransactionService - Order validated probeId=concurrent-03
+[fd4f7627-5299-45eb-a2cb-60ed68a101fb] 2026-12-27 01:58:27.904 [http-nio-127.0.0.1-40329-exec-7] INFO  c.e.l.transaction.TransactionService - Payment processed probeId=concurrent-01
+[3774f7c2-3b54-4f4a-9704-4688df86df3f] 2026-12-27 01:58:27.904 [http-nio-127.0.0.1-40329-exec-1] INFO  c.e.l.transaction.TransactionService - Payment processed probeId=concurrent-05
+[a442ae15-0dc8-46a1-8bd1-de5669cc36ba] 2026-12-27 01:58:27.904 [http-nio-127.0.0.1-40329-exec-6] ERROR c.e.l.t.TransactionController - Transaction Failed probeId=concurrent-00
+java.lang.IllegalStateException: Synthetic transaction failure
+	at com.example.loggingdemo.transaction.TransactionService.process(TransactionService.java:11)
+	at com.example.loggingdemo.transaction.TransactionController.verify(TransactionController.java:21)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.example.loggingdemo.filter.RequestIdFilter.doFilterInternal(RequestIdFilter.java:26)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1272)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1797)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[9a3aef5c-e2dd-49f4-92d1-e2d35ea9fd92] 2026-12-27 01:58:27.905 [http-nio-127.0.0.1-40329-exec-3] INFO  c.e.l.transaction.TransactionService - Payment processed probeId=concurrent-06
+[59010e74-1023-4d23-bec2-6ce3276ab602] 2026-12-27 01:58:27.905 [http-nio-127.0.0.1-40329-exec-2] INFO  c.e.l.transaction.TransactionService - Payment processed probeId=concurrent-07
+[05abf2b2-1ab0-477c-91be-f3f6277702ca] 2026-12-27 01:58:27.905 [http-nio-127.0.0.1-40329-exec-8] INFO  c.e.l.transaction.TransactionService - Payment processed probeId=concurrent-02
+[3774f7c2-3b54-4f4a-9704-4688df86df3f] 2026-12-27 01:58:27.905 [http-nio-127.0.0.1-40329-exec-1] INFO  c.e.l.t.TransactionController - Transaction completed probeId=concurrent-05
+[9a3aef5c-e2dd-49f4-92d1-e2d35ea9fd92] 2026-12-27 01:58:27.905 [http-nio-127.0.0.1-40329-exec-3] INFO  c.e.l.t.TransactionController - Transaction completed probeId=concurrent-06
+[5715f2b8-62dc-4215-8e24-cd542e6171dd] 2026-12-27 01:58:27.905 [http-nio-127.0.0.1-40329-exec-10] INFO  c.e.l.transaction.TransactionService - Payment processed probeId=concurrent-03
+[fd4f7627-5299-45eb-a2cb-60ed68a101fb] 2026-12-27 01:58:27.905 [http-nio-127.0.0.1-40329-exec-7] INFO  c.e.l.t.TransactionController - Transaction completed probeId=concurrent-01
+[59010e74-1023-4d23-bec2-6ce3276ab602] 2026-12-27 01:58:27.905 [http-nio-127.0.0.1-40329-exec-2] INFO  c.e.l.t.TransactionController - Transaction completed probeId=concurrent-07
+[05abf2b2-1ab0-477c-91be-f3f6277702ca] 2026-12-27 01:58:27.905 [http-nio-127.0.0.1-40329-exec-8] INFO  c.e.l.t.TransactionController - Transaction completed probeId=concurrent-02
+[cef50162-3beb-453e-a8fc-614699acc073] 2026-12-27 01:58:27.905 [http-nio-127.0.0.1-40329-exec-9] ERROR c.e.l.t.TransactionController - Transaction Failed probeId=concurrent-04
+java.lang.IllegalStateException: Synthetic transaction failure
+	at com.example.loggingdemo.transaction.TransactionService.process(TransactionService.java:11)
+	at com.example.loggingdemo.transaction.TransactionController.verify(TransactionController.java:21)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.example.loggingdemo.filter.RequestIdFilter.doFilterInternal(RequestIdFilter.java:26)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1272)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1797)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[5715f2b8-62dc-4215-8e24-cd542e6171dd] 2026-12-27 01:58:27.905 [http-nio-127.0.0.1-40329-exec-10] INFO  c.e.l.t.TransactionController - Transaction completed probeId=concurrent-03
+[21cb6cde-4e61-49bb-9329-7354cf9fb61e] 2026-12-27 01:58:27.909 [http-nio-127.0.0.1-40329-exec-4] INFO  c.e.l.t.TransactionController - Transaction started probeId=concurrent-08
+[20c2273d-bc64-48e6-b13b-e9c7b365e04a] 2026-12-27 01:58:27.909 [http-nio-127.0.0.1-40329-exec-5] INFO  c.e.l.t.TransactionController - Transaction started probeId=concurrent-09
+[20c2273d-bc64-48e6-b13b-e9c7b365e04a] 2026-12-27 01:58:27.909 [http-nio-127.0.0.1-40329-exec-5] INFO  c.e.l.transaction.TransactionService - Order validated probeId=concurrent-09
+[21cb6cde-4e61-49bb-9329-7354cf9fb61e] 2026-12-27 01:58:27.909 [http-nio-127.0.0.1-40329-exec-4] INFO  c.e.l.transaction.TransactionService - Order validated probeId=concurrent-08
+[2705f958-b1ee-4489-a28a-a3e05ec1d5de] 2026-12-27 01:58:27.910 [http-nio-127.0.0.1-40329-exec-2] INFO  c.e.l.t.TransactionController - Transaction started probeId=concurrent-12
+[2705f958-b1ee-4489-a28a-a3e05ec1d5de] 2026-12-27 01:58:27.910 [http-nio-127.0.0.1-40329-exec-2] INFO  c.e.l.transaction.TransactionService - Order validated probeId=concurrent-12
+[4f8a919f-2196-42f8-aa69-b8d83e5be325] 2026-12-27 01:58:27.910 [http-nio-127.0.0.1-40329-exec-10] INFO  c.e.l.t.TransactionController - Transaction started probeId=concurrent-10
+[4f8a919f-2196-42f8-aa69-b8d83e5be325] 2026-12-27 01:58:27.911 [http-nio-127.0.0.1-40329-exec-10] INFO  c.e.l.transaction.TransactionService - Order validated probeId=concurrent-10
+[b6fef195-8ff4-47f7-b8a6-70f5cde2532f] 2026-12-27 01:58:27.911 [http-nio-127.0.0.1-40329-exec-7] INFO  c.e.l.t.TransactionController - Transaction started probeId=concurrent-13
+[8e71fe90-d4f4-4924-b493-c4b1b0fdbe40] 2026-12-27 01:58:27.911 [http-nio-127.0.0.1-40329-exec-8] INFO  c.e.l.t.TransactionController - Transaction started probeId=concurrent-14
+[b6fef195-8ff4-47f7-b8a6-70f5cde2532f] 2026-12-27 01:58:27.911 [http-nio-127.0.0.1-40329-exec-7] INFO  c.e.l.transaction.TransactionService - Order validated probeId=concurrent-13
+[601edee4-6454-4e4b-818e-17f9be865f98] 2026-12-27 01:58:27.911 [http-nio-127.0.0.1-40329-exec-6] INFO  c.e.l.t.TransactionController - Transaction started probeId=concurrent-11
+[d556e9c2-5b7a-4f0b-be8a-d8f0b69f31a0] 2026-12-27 01:58:27.911 [http-nio-127.0.0.1-40329-exec-9] INFO  c.e.l.t.TransactionController - Transaction started probeId=concurrent-15
+[8e71fe90-d4f4-4924-b493-c4b1b0fdbe40] 2026-12-27 01:58:27.911 [http-nio-127.0.0.1-40329-exec-8] INFO  c.e.l.transaction.TransactionService - Order validated probeId=concurrent-14
+[601edee4-6454-4e4b-818e-17f9be865f98] 2026-12-27 01:58:27.911 [http-nio-127.0.0.1-40329-exec-6] INFO  c.e.l.transaction.TransactionService - Order validated probeId=concurrent-11
+[d556e9c2-5b7a-4f0b-be8a-d8f0b69f31a0] 2026-12-27 01:58:27.911 [http-nio-127.0.0.1-40329-exec-9] INFO  c.e.l.transaction.TransactionService - Order validated probeId=concurrent-15
+[20c2273d-bc64-48e6-b13b-e9c7b365e04a] 2026-12-27 01:58:28.009 [http-nio-127.0.0.1-40329-exec-5] INFO  c.e.l.transaction.TransactionService - Payment processed probeId=concurrent-09
+[20c2273d-bc64-48e6-b13b-e9c7b365e04a] 2026-12-27 01:58:28.010 [http-nio-127.0.0.1-40329-exec-5] INFO  c.e.l.t.TransactionController - Transaction completed probeId=concurrent-09
+[21cb6cde-4e61-49bb-9329-7354cf9fb61e] 2026-12-27 01:58:28.010 [http-nio-127.0.0.1-40329-exec-4] ERROR c.e.l.t.TransactionController - Transaction Failed probeId=concurrent-08
+java.lang.IllegalStateException: Synthetic transaction failure
+	at com.example.loggingdemo.transaction.TransactionService.process(TransactionService.java:11)
+	at com.example.loggingdemo.transaction.TransactionController.verify(TransactionController.java:21)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.example.loggingdemo.filter.RequestIdFilter.doFilterInternal(RequestIdFilter.java:26)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1272)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1797)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[2705f958-b1ee-4489-a28a-a3e05ec1d5de] 2026-12-27 01:58:28.010 [http-nio-127.0.0.1-40329-exec-2] ERROR c.e.l.t.TransactionController - Transaction Failed probeId=concurrent-12
+java.lang.IllegalStateException: Synthetic transaction failure
+	at com.example.loggingdemo.transaction.TransactionService.process(TransactionService.java:11)
+	at com.example.loggingdemo.transaction.TransactionController.verify(TransactionController.java:21)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.example.loggingdemo.filter.RequestIdFilter.doFilterInternal(RequestIdFilter.java:26)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1272)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1797)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[4f8a919f-2196-42f8-aa69-b8d83e5be325] 2026-12-27 01:58:28.011 [http-nio-127.0.0.1-40329-exec-10] INFO  c.e.l.transaction.TransactionService - Payment processed probeId=concurrent-10
+[b6fef195-8ff4-47f7-b8a6-70f5cde2532f] 2026-12-27 01:58:28.011 [http-nio-127.0.0.1-40329-exec-7] INFO  c.e.l.transaction.TransactionService - Payment processed probeId=concurrent-13
+[4f8a919f-2196-42f8-aa69-b8d83e5be325] 2026-12-27 01:58:28.011 [http-nio-127.0.0.1-40329-exec-10] INFO  c.e.l.t.TransactionController - Transaction completed probeId=concurrent-10
+[8e71fe90-d4f4-4924-b493-c4b1b0fdbe40] 2026-12-27 01:58:28.011 [http-nio-127.0.0.1-40329-exec-8] INFO  c.e.l.transaction.TransactionService - Payment processed probeId=concurrent-14
+[b6fef195-8ff4-47f7-b8a6-70f5cde2532f] 2026-12-27 01:58:28.011 [http-nio-127.0.0.1-40329-exec-7] INFO  c.e.l.t.TransactionController - Transaction completed probeId=concurrent-13
+[601edee4-6454-4e4b-818e-17f9be865f98] 2026-12-27 01:58:28.011 [http-nio-127.0.0.1-40329-exec-6] INFO  c.e.l.transaction.TransactionService - Payment processed probeId=concurrent-11
+[d556e9c2-5b7a-4f0b-be8a-d8f0b69f31a0] 2026-12-27 01:58:28.011 [http-nio-127.0.0.1-40329-exec-9] INFO  c.e.l.transaction.TransactionService - Payment processed probeId=concurrent-15
+[8e71fe90-d4f4-4924-b493-c4b1b0fdbe40] 2026-12-27 01:58:28.011 [http-nio-127.0.0.1-40329-exec-8] INFO  c.e.l.t.TransactionController - Transaction completed probeId=concurrent-14
+[601edee4-6454-4e4b-818e-17f9be865f98] 2026-12-27 01:58:28.011 [http-nio-127.0.0.1-40329-exec-6] INFO  c.e.l.t.TransactionController - Transaction completed probeId=concurrent-11
+[d556e9c2-5b7a-4f0b-be8a-d8f0b69f31a0] 2026-12-27 01:58:28.011 [http-nio-127.0.0.1-40329-exec-9] INFO  c.e.l.t.TransactionController - Transaction completed probeId=concurrent-15
+[] 2026-12-27 01:58:28.052 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+[] 2026-12-27 01:58:28.055 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+[] 2026-12-27 01:58:28.056 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+[] 2026-12-27 01:58:28.056 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete

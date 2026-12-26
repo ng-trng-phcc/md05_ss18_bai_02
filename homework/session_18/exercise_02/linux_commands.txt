@@ -1,0 +1,13 @@
+Các lệnh thực tế chính (theo thứ tự):
+git -C /home/white_ember/DevOps-Lab/md05_ss18_bai_01 status --short --branch
+git -C /home/white_ember/DevOps-Lab/md05_ss18_bai_01 log -1 --format='%H %s'
+java -version
+mvn --version
+git -C /home/white_ember/DevOps-Lab/md05_ss18_bai_01 archive 71c85b4750de79355a0b7be6d74294c874be5704 pom.xml .gitignore src
+mvn -Dmaven.repo.local=/tmp/ss18-maven-repository clean package
+scripts/verify-mdc-requests.sh
+cp target/surefire-reports/com.example.loggingdemo.filter.RequestIdFilterTest.txt docs/evidence/mdc-cleanup-test-results.txt
+Xvfb :93 -screen 0 1600x1000x24 -nolisten tcp
+# Các cửa sổ Kitty riêng hiển thị source và bằng chứng thực; import chụp root của display :93.
+sha256sum homework/session_18/exercise_02/*.png > docs/evidence/screenshot-sha256.txt
+# Các bước Git và release được thực hiện sau khi kiểm tra và hoàn tất hồ sơ.

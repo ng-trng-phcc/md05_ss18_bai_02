@@ -1,0 +1,7 @@
+Baseline missing MDC: PASS
+Sequential requests and failure correlation: PASS (4)
+Concurrent requests: PASS (16 requests, 8 workers, overlap observed)
+Distinct UUIDs: PASS (20)
+Console prefixes, JSON MDC and failure stack trace: PASS
+Request context cross-contamination: none observed
+Failed request filtered: ac665631-8531-438c-8efa-00eecb7a3480

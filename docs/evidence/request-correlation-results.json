@@ -1,0 +1,65 @@
+{
+  "sequential": [
+    {
+      "probeId": "seq-one",
+      "status": 200,
+      "requestId": "7b94db51-c439-4289-a88e-e6e2d5a33d01",
+      "responseHeaders": {
+        "X-Request-ID": "7b94db51-c439-4289-a88e-e6e2d5a33d01"
+      },
+      "body": {
+        "probeId": "seq-one",
+        "result": "ok"
+      },
+      "started": 27762.626831582,
+      "ended": 27762.802398024,
+      "failure": false
+    },
+    {
+      "probeId": "seq-two",
+      "status": 200,
+      "requestId": "74cc7897-3b90-4e24-8234-b54d788aca6b",
+      "responseHeaders": {
+        "X-Request-ID": "74cc7897-3b90-4e24-8234-b54d788aca6b"
+      },
+      "body": {
+        "probeId": "seq-two",
+        "result": "ok"
+      },
+      "started": 27762.80243894,
+      "ended": 27762.906130637,
+      "failure": false
+    },
+    {
+      "probeId": "failure-one",
+      "status": 500,
+      "requestId": "ac665631-8531-438c-8efa-00eecb7a3480",
+      "responseHeaders": {
+        "X-Request-ID": "ac665631-8531-438c-8efa-00eecb7a3480"
+      },
+      "body": {
+        "probeId": "failure-one",
+        "result": "controlled failure"
+      },
+      "started": 27762.906180534,
+      "ended": 27763.012495601,
+      "failure": true
+    },
+    {
+      "probeId": "after-failure",
+      "status": 200,
+      "requestId": "2d170dca-cfa6-49d5-baf6-44cd3d7b27db",
+      "responseHeaders": {
+        "X-Request-ID": "2d170dca-cfa6-49d5-baf6-44cd3d7b27db"
+      },
+      "body": {
+        "probeId": "after-failure",
+        "result": "ok"
+      },
+      "started": 27763.012543059,
+      "ended": 27763.116273354,
+      "failure": false
+    }
+  ],
+  "failedId": "ac665631-8531-438c-8efa-00eecb7a3480"
+}

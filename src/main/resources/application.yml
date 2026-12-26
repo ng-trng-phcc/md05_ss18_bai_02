@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: logging-profile-demo
+  main:
+    banner-mode: "off"
+server:
+  address: 127.0.0.1
+  port: 18182
+management:
+  server:
+    address: 127.0.0.1
+    port: 19182
+  endpoints:
+    web:
+      exposure:
+        include: health,info,loggers

@@ -1,0 +1,3 @@
+[ac665631-8531-438c-8efa-00eecb7a3480] 2026-12-27 01:58:27.587 [http-nio-127.0.0.1-40329-exec-4] INFO  c.e.l.t.TransactionController - Transaction started probeId=failure-one
+[ac665631-8531-438c-8efa-00eecb7a3480] 2026-12-27 01:58:27.588 [http-nio-127.0.0.1-40329-exec-4] INFO  c.e.l.transaction.TransactionService - Order validated probeId=failure-one
+[ac665631-8531-438c-8efa-00eecb7a3480] 2026-12-27 01:58:27.688 [http-nio-127.0.0.1-40329-exec-4] ERROR c.e.l.t.TransactionController - Transaction Failed probeId=failure-one
